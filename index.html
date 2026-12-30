@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DaniloDevSR — Laboratorio creativo</title>
-  <meta name="description" content="Explora atlas, herramientas, juegos y experiencias web gratuitas en el laboratorio creativo de DaniloDevSR.">
+  <meta name="description" content="Explora atlas, herramientas, juegos y experimentos web gratuitos en el laboratorio creativo de DaniloDevSR.">
   <link rel="canonical" href="https://danilodevsr.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="DaniloDevSR — Laboratorio creativo">
@@ -611,7 +611,7 @@ body.landing-page .lab-card p { color:#555; font-size:14px; line-height:1.8; mar
 body.landing-page .lab-card-tags { font-size:9px; line-height:1.9; color:#555; margin-bottom:22px; }
 body.landing-page .lab-card-link { display:flex; justify-content:space-between; gap:12px; margin-top:auto; border:1px solid #000; padding:11px 12px; font-size:10px; font-weight:700; }
 body.landing-page .lab-card-link:hover { background:#000; color:#fff; }
-body.landing-page .collections-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
+body.landing-page .collections-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
 body.landing-page .collection-wide { grid-column:span 2; background:#f7f7f8; }
 body.landing-page .collection-card { min-height:250px; }
 body.landing-page .collection-card h3 { font-size:23px; line-height:1.15; letter-spacing:-.03em; margin:14px 0; }
@@ -686,8 +686,8 @@ body.landing-page .footer-row>.mono { font-size:10px; }
       <a href="/" class="brand mono">DANILODEVSR</a>
       <button class="menu-toggle mono" type="button" aria-expanded="false" aria-controls="home-nav">MENÚ <span aria-hidden="true">+</span></button>
       <nav id="home-nav" class="nav-links mono" aria-label="Navegación principal">
+        <a href="#destacados">DESTACADOS</a>
         <a href="#colecciones">EXPLORAR</a>
-        <a href="#showroom">DEMOS</a>
         <a href="#proyectos">CATÁLOGO</a>
         <a href="https://github.com/danilodevsr" target="_blank" rel="noopener">GITHUB ↗</a>
       </nav>
@@ -700,10 +700,10 @@ body.landing-page .footer-row>.mono { font-size:10px; }
       <img src="/assets/home/hero-white-podium.webp" alt="Taller digital de Danilo: datos, desarrollo web y experimentación" width="2752" height="1536" fetchpriority="high">
       <div class="image-label mono"><span aria-hidden="true">●</span> LABORATORIO CREATIVO // IDEAS EN MOVIMIENTO</div>
     </section>
-    <div class="home-ticker mono" aria-label="Laboratorio creativo gratuito: atlas, herramientas, juegos y experiencias web">
+    <div class="home-ticker mono" aria-label="Laboratorio creativo gratuito: atlas, herramientas, juegos y experimentos">
       <div class="ticker-track" aria-hidden="true">
-        <span>● LABORATORIO ABIERTO <i>/</i> ACCESO GRATUITO <i>/</i> ATLAS · HERRAMIENTAS · JUEGOS <i>/</i> EXPERIENCIAS WEB · CURIOSIDAD SIN FIN <i>/</i></span>
-        <span>● LABORATORIO ABIERTO <i>/</i> ACCESO GRATUITO <i>/</i> ATLAS · HERRAMIENTAS · JUEGOS <i>/</i> EXPERIENCIAS WEB · CURIOSIDAD SIN FIN <i>/</i></span>
+        <span>● LABORATORIO ABIERTO <i>/</i> ACCESO GRATUITO <i>/</i> ATLAS · HERRAMIENTAS · JUEGOS <i>/</i> EXPERIMENTOS · CURIOSIDAD SIN FIN <i>/</i></span>
+        <span>● LABORATORIO ABIERTO <i>/</i> ACCESO GRATUITO <i>/</i> ATLAS · HERRAMIENTAS · JUEGOS <i>/</i> EXPERIMENTOS · CURIOSIDAD SIN FIN <i>/</i></span>
       </div>
     </div>
     <section id="destacados" class="home-section container">
@@ -717,37 +717,26 @@ body.landing-page .footer-row>.mono { font-size:10px; }
     <section id="colecciones" class="home-section container">
       <div class="section-heading"><div><p class="eyebrow mono">ELIGE UN RECORRIDO</p><h2>EXPLORA EL LABORATORIO</h2></div><span class="section-note mono">A TU RITMO ↘</span></div>
       <div class="collections-grid">
-        <a class="collection-card collection-wide" href="/?cat=demos#proyectos"><span class="eyebrow mono">01 // DEMOS</span><h3>WEBS QUE SE EXPLORAN.</h3><p>Una colección de interfaces, narrativas visuales y experimentos de diseño. Entra, recorre y juega con cada propuesta.</p><span class="card-bottom mono">EXPLORAR DEMOS <span>↗</span></span></a>
-        <a class="collection-card" href="/?cat=atlas#proyectos"><span class="eyebrow mono">02 // ATLAS</span><h3>CAMBIA DE ESCALA.</h3><p>Del mapa del mundo al cuerpo humano y las relaciones entre especies.</p><span class="card-bottom mono">EXPLORAR ATLAS <span>↗</span></span></a>
-        <a class="collection-card" href="/?cat=tools#proyectos"><span class="eyebrow mono">03 // HERRAMIENTAS</span><h3>HAZ ALGO ÚTIL.</h3><p>Imágenes, documentos, agendas y código: pequeñas utilidades para tareas concretas.</p><span class="card-bottom mono">VER HERRAMIENTAS <span>↗</span></span></a>
-        <a class="collection-card" href="/?cat=games#proyectos"><span class="eyebrow mono">04 // JUEGOS</span><h3>UNA PAUSA PARA JUGAR.</h3><p>Bingo para compartir y una línea de tiempo para poner a prueba tu memoria.</p><span class="card-bottom mono">ELEGIR JUEGO <span>↗</span></span></a>
-        <a class="collection-card" href="/?cat=experimental#proyectos"><span class="eyebrow mono">05 // EXPERIMENTALES</span><h3>PRUEBA OTRA IDEA.</h3><p>Tiempo, cámara y datos cotidianos vistos desde pequeños experimentos web.</p><span class="card-bottom mono">ABRIR EL LAB <span>↗</span></span></a>
+        <a class="collection-card" href="/?cat=atlas#proyectos"><span class="eyebrow mono">01 // ATLAS</span><h3>CAMBIA DE ESCALA.</h3><p>Del mapa del mundo al cuerpo humano y las relaciones entre especies.</p><span class="card-bottom mono">EXPLORAR ATLAS <span>↗</span></span></a>
+        <a class="collection-card" href="/?cat=tools#proyectos"><span class="eyebrow mono">02 // HERRAMIENTAS</span><h3>HAZ ALGO ÚTIL.</h3><p>Imágenes, documentos, agendas y código: pequeñas utilidades para tareas concretas.</p><span class="card-bottom mono">VER HERRAMIENTAS <span>↗</span></span></a>
+        <a class="collection-card" href="/?cat=games#proyectos"><span class="eyebrow mono">03 // JUEGOS</span><h3>UNA PAUSA PARA JUGAR.</h3><p>Bingo para compartir y una línea de tiempo para poner a prueba tu memoria.</p><span class="card-bottom mono">ELEGIR JUEGO <span>↗</span></span></a>
+        <a class="collection-card" href="/?cat=experimental#proyectos"><span class="eyebrow mono">04 // EXPERIMENTALES</span><h3>PRUEBA OTRA IDEA.</h3><p>Tiempo, cámara y datos cotidianos vistos desde pequeños experimentos web.</p><span class="card-bottom mono">ABRIR EL LAB <span>↗</span></span></a>
       </div>
-    </section>
-    <section class="panorama divider" aria-label="Ideas y automatización">
-      <img src="/assets/home/banner-automations.webp" alt="Escena de automatización y experimentación técnica" loading="lazy" width="2752" height="1536">
-      <div class="image-label mono">#02 · EXPERIENCIAS // DISEÑO & CÓDIGO</div>
-    </section>
-    <section id="showroom" class="home-section container">
-      <div class="section-heading"><div><p class="eyebrow mono">NARRATIVAS // INTERACCIÓN & MOVIMIENTO</p><h2>EXPERIENCIAS WEB</h2></div><a class="section-note mono" href="/?cat=demos#proyectos">VER TODAS LAS DEMOS ↗</a></div>
-      <p class="section-intro">Ideas convertidas en recorridos: producto, naturaleza, hardware y arte. Abre una experiencia y descubre cómo se cuenta.</p>
-      <div id="showroom-grid" class="home-demo-grid"></div>
-      <a class="showroom-link mono" href="/?cat=demos#proyectos">VER TODAS LAS DEMOS <span>↗</span></a>
     </section>
     <section class="panorama divider" aria-label="Herramientas del laboratorio">
       <img src="/assets/home/banner-tools.webp" alt="Herramientas y recursos del taller digital" loading="lazy" width="2752" height="1536">
-      <div class="image-label mono">#03 · RECURSOS // HERRAMIENTAS & JUEGOS</div>
+      <div class="image-label mono">#02 · RECURSOS // HERRAMIENTAS & JUEGOS</div>
     </section>
     <section id="proyectos" class="home-section home-catalog">
       <div class="container">
         <div class="section-heading"><div><p class="eyebrow mono">DIRECTORIO // PROYECTOS DEL LABORATORIO</p><h2>CATÁLOGO COMPLETO</h2></div><span class="section-note mono" id="catalog-count" role="status" aria-live="polite"></span></div>
-        <p class="section-intro">Busca una utilidad o elige una categoría. Las experiencias web se reúnen en <a href="/?cat=demos#proyectos">Demos ↗</a>.</p>
+        <p class="section-intro">Busca una utilidad o elige una categoría para explorar los proyectos del laboratorio.</p>
         <div class="catalog-toolbar">
           <label class="search-box-wrap" for="search-input"><span class="search-label mono">BUSCAR //</span><input type="search" id="search-input" class="search-input" placeholder="Atlas, imágenes, bingo, PDF…" autocomplete="off"></label>
           <div id="filter-pills" class="filter-pills" role="group" aria-label="Filtrar por categoría"></div>
         </div>
         <div id="projects-grid" class="projects-grid"></div>
-        <noscript><p>Activa JavaScript para buscar en el catálogo. También puedes explorar las <a href="/?cat=demos#proyectos">demos</a>.</p></noscript>
+        <noscript><p>Activa JavaScript para buscar y filtrar el catálogo de proyectos.</p></noscript>
       </div>
     </section>
   </main>
@@ -879,83 +868,11 @@ const PROJECTS = [
     emoji: '⏳',
     tags: ['Historia', 'Trivia', 'Cronología'],
     category: 'games'
-  },
-
-  // --- SHOWROOM // DEMOS DE ALTO IMPACTO (/demos/) ---
-  {
-    id: 'D01',
-    title: 'Montessori Home · Pizarras Kids',
-    desc: 'Landing page interactiva para producto infantil con simulador de pizarra en tiempo real y selector pedagógico para familias.',
-    path: '/demos/pizarras-kids-learning/',
-    emoji: '🖍️',
-    tags: ['Scrollytelling', 'Montessori', 'iFraldas Skin', 'Canvas 2D'],
-    category: 'demos',
-    showroomBadge: 'DEMO 01 // INTERACTIVO',
-    showroomSkin: 'CANVAS & PEDAGOGÍA',
-    showroomEnfoque: 'Conversión & Producto Infantil',
-    showroomTecnologia: 'Canvas 2D · Interactivo',
-    showroomCardClass: 'card-ifraldas'
-  },
-  {
-    id: 'D02',
-    title: 'Thalassa Pacific · Custodia Ecuatorial',
-    desc: 'Experiencia editorial inmersiva para iniciativa científica y conservación con audio reactivo y monitoreo satelital en vivo.',
-    path: '/demos/thalassa-ocean-guardians/',
-    emoji: '🐋',
-    tags: ['Editorial', 'VoiceBox Skin', 'Lenis', 'Conservación'],
-    category: 'demos',
-    showroomBadge: 'DEMO 02 // EDITORIAL',
-    showroomSkin: 'ALTO CONTRASTE',
-    showroomEnfoque: 'Narrativa de Marca & ONG',
-    showroomTecnologia: 'Diseño Editorial · Web Audio',
-    showroomCardClass: 'card-voicebox'
-  },
-  {
-    id: 'D03',
-    title: 'EXUS Customs · Series S Bespoke',
-    desc: 'Catálogo interactivo de producto premium con selector visual de aleaciones, acabados mecanizados y sonido posicional.',
-    path: '/demos/series-s-craft-studio/',
-    emoji: '🎮',
-    tags: ['Bespoke', 'Titanio CNC', 'Hardware', 'GSAP'],
-    category: 'demos',
-    showroomBadge: 'DEMO 03 // BESPOKE',
-    showroomSkin: 'PRODUCTO PREMIUM',
-    showroomEnfoque: 'Showroom de Lujo & Hardware',
-    showroomTecnologia: 'Showcase 3D · Audio Espacial',
-    showroomCardClass: 'card-craft'
-  },
-  {
-    id: 'D04',
-    title: 'Xbox Series X · Monolith Next-Gen',
-    desc: 'Showcase brutalista e interactivo de producto con tipografía 3D cilíndrica cinética, curve-swipe y pinned specs.',
-    path: '/demos/xbox-next-gen-showcase/',
-    emoji: '⬛',
-    tags: ['GSAP', 'ScrollTrigger', 'Hardware', 'SplitText'],
-    category: 'demos',
-    showroomBadge: 'DEMO 04 // HARDWARE',
-    showroomSkin: 'GSAP & NEXT-GEN',
-    showroomEnfoque: 'Showroom Brutalista & Hardware',
-    showroomTecnologia: 'GSAP 3 · ScrollTrigger · SplitText',
-    showroomCardClass: 'card-xbox'
-  },
-  {
-    id: 'D05',
-    title: 'Atelier Cinemático · Arte & Óleo',
-    desc: 'Recorrido cinemático desde la arquitectura brutalista hasta la revelación de una obra al óleo, con secuencias Canvas 2D y ficha editorial.',
-    path: '/demos/cinematic-web-painting/',
-    emoji: '🎨',
-    tags: ['Scrollytelling', 'Canvas 2D', 'Lenis', 'Arte'],
-    category: 'demos',
-    showroomBadge: 'DEMO 05 // ARTE',
-    showroomSkin: 'ARTE & ARQUITECTURA',
-    showroomEnfoque: 'Narrativa cinemática & Arte',
-    showroomTecnologia: 'Astro · Canvas 2D · Lenis',
-    showroomCardClass: 'card-atelier'
   }
 ];
 
 // --- LÓGICA DE INTERACCIÓN & RENDERIZADO ---
-const CATEGORY_LABELS = { all: "TODOS", demos: "DEMOS", atlas: "ATLAS", tools: "HERRAMIENTAS", games: "JUEGOS", experimental: "EXPERIMENTALES" };
+const CATEGORY_LABELS = { all: "TODOS", atlas: "ATLAS", tools: "HERRAMIENTAS", games: "JUEGOS", experimental: "EXPERIMENTALES" };
 const params = new URLSearchParams(window.location.search);
 let currentCategory = Object.hasOwn(CATEGORY_LABELS, params.get("cat")) ? params.get("cat") : "all";
 let searchQuery = "";
@@ -967,12 +884,12 @@ const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({ "&": "&amp
 const normalise = value => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
 function projectCard(p, featured = false) {
-  if (featured) return `<article class="lab-card ${p.category === "demos" ? "demo-card" : ""}">
+  if (featured) return `<article class="lab-card">
     <div class="lab-card-meta mono"><span>#${escapeHtml(p.id)}</span><span class="live-label">EXPLORAR</span></div>
     <span class="eyebrow mono">${CATEGORY_LABELS[p.category]} // ${p.category === "atlas" ? "EXPLORADOR VISUAL" : "EXPERIENCIA INTERACTIVA"}</span>
     <h3>${escapeHtml(p.title)}</h3><p>${escapeHtml(p.desc)}</p>
     <div class="lab-card-tags mono">${p.tags.map(escapeHtml).join(" · ")}</div>
-    <a class="lab-card-link mono" href="${p.path}"><span>ABRIR ${p.category === "demos" ? "EXPERIENCIA" : "PROYECTO"}</span><span>↗</span></a></article>`;
+    <a class="lab-card-link mono" href="${p.path}"><span>ABRIR PROYECTO</span><span>↗</span></a></article>`;
   return `<article class="project-card"><div class="p-card-top mono"><span>#${escapeHtml(p.id)}</span><span aria-hidden="true">${p.emoji}</span></div>
     <h3 class="p-card-title">${escapeHtml(p.title)}</h3><p class="p-card-desc">${escapeHtml(p.desc)}</p>
     <div class="p-card-tags mono">${p.tags.map(t => `<span class="p-card-tag">${escapeHtml(t)}</span>`).join("")}</div>
@@ -1009,7 +926,6 @@ searchInput.addEventListener("input", () => { searchQuery = normalise(searchInpu
 
 const featuredIds = ["A01","A02","A03"];
 document.getElementById("featured-grid").innerHTML = featuredIds.map(id => PROJECTS.find(p => p.id === id)).filter(Boolean).map(p => projectCard(p,true)).join("");
-document.getElementById("showroom-grid").innerHTML = PROJECTS.filter(p => p.category === "demos").map(p => projectCard(p,true)).join("");
 document.getElementById("current-year").textContent = new Date().getFullYear();
 
 const menuButton = document.querySelector(".menu-toggle");
